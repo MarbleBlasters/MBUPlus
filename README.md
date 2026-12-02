@@ -57,7 +57,9 @@ To Be Populated Later
 # Resources
 
 - [UltraRebirth Website](https://ultrarebirth.xyz)
-- [MBHaxe Port](https://github.com/RandomityGuy/MBHaxe/)  
+- [MBHaxe Port](https://github.com/RandomityGuy/MBHaxe/)
+
+- [Official Marble Blast Community](https://marbleblast.com)    
 
 # License
 
