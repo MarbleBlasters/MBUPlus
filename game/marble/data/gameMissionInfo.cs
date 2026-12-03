@@ -398,10 +398,20 @@ function GameMissionInfo::selectMission(%this, %index)
 
 function GameMissionInfo::setPreviewSun(%this)
 {
+   %mission = %this.getCurrentMission();
    for (%i = 0; %i < getWordCount($sunvariables); %i++)
    {
       %varName = getWord($sunvariables, %i);
-      eval("Mega_Sun." @ %varName @ " = " @ %this @ ".getCurrentMission().sun[" @ %varName @ "];");
+      
+      if (%mission.sunuseCustomSun $= "")
+      {
+         %mission.sunuseCustomSun = 0;
+      }
+
+      if (%mission.sun[%varName] !$= "")
+      {
+         eval("Mega_Sun." @ %varName @ " = %mission.sun[" @ %varName @ "];");
+      }
    }
 
    Mega_Sun.apply();
